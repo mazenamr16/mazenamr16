@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mazen Amr 👋
 
-<!--
-**mazenamr16/mazenamr16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+I'm an Engineering student at Ain Shams University with a passion for software development and problem-solving. I enjoy building practical applications and continuously learning new technologies.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Flutter & Dart
+- C++
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Object-Oriented Programming (OOP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📱 Projects
+
+### Student Schedule App
+A Flutter application that helps students organize their lecture and section schedules in an easy and efficient way.
+
+### Restaurant Website
+A responsive restaurant website developed as a university team project using web technologies.
+
+## 🎯 Interests
+- Mobile App Development
+- Web Development
+- Software Engineering
+- Problem Solving
+
+## 📫 Contact
+- GitHub: https://github.com/mazenamr16
+- Email: your_email@example.com
