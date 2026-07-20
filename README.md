@@ -1,9 +1,9 @@
-# Hi, I'm Mazen Amr 👋
+# Hi, I'm Mazen Amr 
 
-## 👨‍💻 About Me
+##  About Me
 I'm an Engineering student at Ain Shams University with a passion for software development and problem-solving. I enjoy building practical applications and continuously learning new technologies.
 
-## 🚀 Skills
+##  Skills
 - Flutter & Dart
 - C++
 - HTML
@@ -12,7 +12,7 @@ I'm an Engineering student at Ain Shams University with a passion for software d
 - Git & GitHub
 - Object-Oriented Programming (OOP)
 
-## 📱 Projects
+##  Projects
 
 ### Student Schedule App
 A Flutter application that helps students organize their lecture and section schedules in an easy and efficient way.
@@ -20,12 +20,12 @@ A Flutter application that helps students organize their lecture and section sch
 ### Restaurant Website
 A responsive restaurant website developed as a university team project using web technologies.
 
-## 🎯 Interests
+##  Interests
 - Mobile App Development
 - Web Development
 - Software Engineering
 - Problem Solving
 
-## 📫 Contact
+##  Contact
 - GitHub: https://github.com/mazenamr16
 - Email: your_email@example.com
